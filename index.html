@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Perpignan Camper, notre stratégie pour vous</title>
+<meta name="claude:search" content="Présentation de recommandation digitale pour un concessionnaire de camping-cars des Pyrénées-Orientales : son métier, ses clients et ses priorités, une stratégie en cinq blocs indépendants (fondations, Google Ads, Social Stories, diffusion Meta par zone, presse locale), planning, indicateurs et un calculateur pour composer son propre pack sur l'année.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ac:#F85A20;--noir:#140906;--creme:#FFF6F0;--brique:#C03A14;--filet:#E6DCD4;--noisette:#7A4A36;--vert:#2E7D4F;--head:'Sora',system-ui,sans-serif;--body:'Lato',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:var(--noir);font-family:var(--body);color:var(--noir)}
+#deck{display:flex;height:100vh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none}
+#deck::-webkit-scrollbar{display:none}
+.slide{min-width:100%;height:100vh;scroll-snap-align:start;padding:6vh 7vw 11vh;overflow-y:auto;display:flex;flex-direction:column;justify-content:center;position:relative}
+.light{background:#fff}.cream{background:var(--creme)}
+.dark{background:radial-gradient(900px 500px at 85% 0%,rgba(248,90,32,.35),transparent 60%),var(--noir);color:var(--creme)}
+.cover{background:radial-gradient(1100px 600px at 80% 100%,rgba(248,90,32,.5),transparent 60%),var(--noir);color:var(--creme)}
+.kick{font:700 12px var(--head);letter-spacing:.18em;text-transform:uppercase;color:var(--ac);margin-bottom:12px}
+h1{font:800 clamp(30px,4.6vw,58px)/1.08 var(--head)}
+h2{font:700 clamp(22px,2.8vw,37px)/1.15 var(--head);margin-bottom:16px}
+h3{font:700 16px var(--head);margin-bottom:6px}
+p,li{font-size:clamp(13px,1.25vw,16px);line-height:1.45}
+li{margin-left:16px}
+.sub{font-size:clamp(15px,1.6vw,20px);margin-top:16px;max-width:46ch;opacity:.9}
+.lead{font-size:clamp(13px,1.35vw,17px);opacity:.82;max-width:70ch;margin:-4px 0 14px;line-height:1.45}
+.grid{display:grid;gap:14px}.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{border:1px solid var(--filet);border-radius:14px;padding:16px;background:#fff;min-width:0}
+.dark .card,.cover .card{background:rgba(255,246,240,.07);border-color:rgba(255,246,240,.18)}
+.cream .card{background:#fff}
+.card.hl{border-color:var(--ac);box-shadow:0 0 0 2px var(--ac) inset}
+.big{font:800 clamp(28px,3.4vw,46px)/1 var(--head);color:var(--ac)}
+.big small{font:700 13px var(--head);color:inherit;opacity:.7}
+.small{font-size:13px;opacity:.78;margin-top:5px;line-height:1.4}
+.tag{display:inline-block;font:700 11px var(--head);padding:3px 9px;border-radius:99px;background:var(--ac2,var(--ac));color:#fff;margin-bottom:8px}
+.tag.n{background:var(--noir);color:var(--creme)}.dark .tag.n{background:var(--creme);color:var(--noir)}
+.tag.g{background:var(--vert)}
+.i{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ico{width:46px;height:46px;border-radius:14px;background:var(--ac2,var(--ac));display:flex;align-items:center;justify-content:center;margin-bottom:10px;color:#fff}
+.ico.s{width:30px;height:30px;border-radius:9px;margin:0}.ico.s .i{width:17px;height:17px}
+.ico.ok{background:var(--vert)}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:99px;background:var(--creme);border:1px solid var(--filet);font:700 13px var(--head)}
+.dark .pill{background:rgba(255,246,240,.09);border-color:rgba(255,246,240,.2)}
+.pill.ok{background:#E8F3EC;border-color:#BFDCC9;color:#1c5a37}
+.pill .ico{width:26px;height:26px;border-radius:8px;margin:0}.pill .i{width:16px;height:16px}
+.flow{display:flex;gap:10px;align-items:stretch;flex-wrap:wrap}
+.step{flex:1;min-width:130px;border-radius:14px;padding:12px;background:var(--creme);border:1px solid var(--filet);font:700 13px var(--head);text-align:center}
+.dark .step{background:rgba(255,246,240,.07);border-color:rgba(255,246,240,.18)}
+.step em{font:800 22px var(--head);color:var(--ac);font-style:normal;display:block;margin-bottom:2px}
+.step p{font:400 12px var(--body);opacity:.8;margin-top:4px}
+.arrow{display:grid;grid-template-columns:1fr 34px 1fr;gap:10px;align-items:stretch;margin:7px 0}
+.arrow .mid{display:flex;align-items:center;justify-content:center;color:var(--ac)}
+.js .slide:not(.in) .rise{opacity:0;transform:translateY(14px)}
+.rise{transition:opacity .7s ease,transform .7s ease}
+.rise:nth-child(2){transition-delay:.1s}.rise:nth-child(3){transition-delay:.2s}.rise:nth-child(4){transition-delay:.3s}.rise:nth-child(5){transition-delay:.4s}.rise:nth-child(6){transition-delay:.5s}
+.mix>*:nth-child(4n+2){--ac2:#C03A14}.mix>*:nth-child(4n+3){--ac2:#7A4A36}.mix>*:nth-child(4n+4){--ac2:#E8885A}
+.mix .big{color:var(--ac2,var(--ac))}
+.invest{display:flex;align-items:center;gap:12px;margin-top:14px;padding:12px 16px;border-radius:14px;background:var(--noir);color:var(--creme);flex-wrap:wrap}
+.dark .invest{background:var(--creme);color:var(--noir)}
+.invest b{font:800 clamp(18px,2vw,26px) var(--head);color:var(--ac)}
+.invest span{font-size:13px;opacity:.85}
+.note{font-size:12px;opacity:.7;margin-top:12px;line-height:1.4}
+.mk{background:var(--creme);border-radius:12px;padding:12px;display:grid;gap:8px;color:var(--noir)}
+.mk-line{background:#fff;border:1px solid var(--filet);border-radius:8px;padding:8px 10px;font-size:12.5px;display:flex;gap:8px;align-items:center}
+.cities{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.cities span{font:700 12px var(--head);padding:5px 10px;border-radius:99px;background:var(--creme);border:1px solid var(--filet);color:var(--noir)}
+.dark .cities span{background:rgba(255,246,240,.09);border-color:rgba(255,246,240,.2);color:var(--creme)}
+.cities span.x{border-style:dashed;opacity:.8}
+.stat{display:flex;gap:18px;flex-wrap:wrap;margin-top:6px}
+.stat div{min-width:110px}
+.stat b{display:block;font:800 clamp(20px,2.2vw,28px) var(--head);color:var(--ac)}
+.stat span{font-size:12px;opacity:.8}
+
+@keyframes pop{from{opacity:0;transform:scale(.8)}to{opacity:1;transform:none}}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes typing{from{width:0}to{width:20ch}}
+@keyframes ping{0%{transform:scale(1);opacity:.55}100%{transform:scale(3);opacity:0}}
+.slide.in .seq>*{animation:pop .55s both}
+.slide.in .seq>*:nth-child(1){animation-delay:.1s}.slide.in .seq>*:nth-child(2){animation-delay:.45s}.slide.in .seq>*:nth-child(3){animation-delay:.8s}.slide.in .seq>*:nth-child(4){animation-delay:1.15s}.slide.in .seq>*:nth-child(5){animation-delay:1.5s}.slide.in .seq>*:nth-child(6){animation-delay:1.85s}.slide.in .seq>*:nth-child(7){animation-delay:2.2s}.slide.in .seq>*:nth-child(8){animation-delay:2.55s}.slide.in .seq>*:nth-child(9){animation-delay:2.9s}
+.flow .arr{align-self:center;width:22px;height:22px;color:var(--ac);flex:none}
+.flow.big4 .step{padding:16px 12px}
+.flow .step .ico{margin:0 auto 8px}
+.serp{background:#fff;border:1px solid var(--filet);border-radius:14px;padding:12px 16px;margin-bottom:14px;max-width:580px}
+.sbar{display:flex;align-items:center;gap:10px;border:1px solid var(--filet);border-radius:99px;padding:8px 14px;font-size:15px}
+.sbar .i{width:18px;height:18px;color:var(--noisette)}
+.typed{display:inline-block;overflow:hidden;white-space:nowrap;vertical-align:bottom;width:20ch}
+.slide.in .typed{animation:typing 2s steps(20) both}
+.ad{margin-top:10px;font-size:13px}
+.ad b{display:block;color:var(--brique);font:700 15px var(--head);margin:3px 0}
+.ad p{font-size:13px}
+.adtag{font:700 11px var(--head);border:1px solid var(--noir);border-radius:4px;padding:0 5px;margin-right:6px}
+.slide.in .ad{animation:up .6s 2.1s both}
+.rings{display:flex;gap:14px;margin:12px 0 6px}
+.rn{flex:1;text-align:center;font-size:12px;line-height:1.3}
+.rn i{display:flex;width:54px;height:54px;margin:0 auto 6px;border-radius:50%;align-items:center;justify-content:center;font:800 18px var(--head);font-style:normal;color:var(--creme);background:linear-gradient(var(--noir),var(--noir)) padding-box,conic-gradient(var(--ac),var(--brique),#E8885A,var(--ac)) border-box;border:3px solid transparent}
+.mapwrap{display:grid;grid-template-columns:minmax(250px,.85fr) 1.15fr;gap:18px;align-items:center}
+.map{width:100%;max-height:66vh;height:auto;border-radius:16px;border:1px solid var(--filet);background:#F6EFE8}
+.map text{font:700 12.5px var(--head);fill:var(--noir);paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}
+.map text.cc{font-size:15px}
+.map text.sea{font:400 italic 11px var(--body);fill:#6E8E9C;stroke:none}
+.map text.es{font:700 12px var(--head);fill:#B9ADA2;stroke:none;letter-spacing:.2em}
+.cty{transition:opacity .5s ease var(--d,0s)}
+.js .slide:not(.in) .cty{opacity:0}
+.pulse{transform-box:fill-box;transform-origin:center;animation:ping 2.2s ease-out infinite}
+.legend{display:grid;gap:12px}
+/* calculateur */
+.packs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+.pack{font-family:var(--body);text-align:left;border:1.5px solid var(--filet);background:#fff;border-radius:14px;padding:12px 14px;cursor:pointer;color:var(--noir);display:flex;flex-direction:column;gap:4px;transition:border-color .2s,box-shadow .2s}
+.pack b{font:700 14px var(--head)}
+.pack span{font-size:12px;opacity:.75;line-height:1.35}
+.pack em{font:800 16px var(--head);color:var(--ac);font-style:normal;margin-top:4px}
+.pack.on{border-color:var(--ac);box-shadow:0 0 0 2px var(--ac) inset}
+.mods{display:grid;gap:10px}
+.mod{background:#fff;border:1px solid var(--filet);border-radius:14px;padding:12px 14px;transition:opacity .2s}
+.mod.off .rg,.mod.off .sites{opacity:.35;pointer-events:none}
+.sw{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+.sw input{margin-top:3px;width:18px;height:18px;accent-color:var(--ac);flex:none}
+.sw b{font:700 14px var(--head)}.sw i{font-size:12px;opacity:.7;font-style:normal;margin-left:4px}
+.rg{display:flex;align-items:center;gap:12px;margin-top:8px}
+.rg input[type=range]{flex:1;accent-color:var(--ac)}
+.rg output{font:700 13px var(--head);min-width:110px;text-align:right}
+.sites{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px;font-size:12.5px}
+.sites label{display:flex;gap:6px;align-items:center;cursor:pointer}
+.sites input{accent-color:var(--ac)}
+.recap{background:var(--noir)!important;color:var(--creme);border-color:var(--noir)!important}
+.recap h3{color:var(--ac)}
+.rl{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid rgba(255,246,240,.15);font-size:13px}
+.rl span:last-child{font:700 13px var(--head);white-space:nowrap}
+.rl small{display:block;opacity:.65;font-size:11.5px}
+.tot{display:flex;justify-content:space-between;align-items:baseline;margin-top:10px}
+.tot b{font:800 clamp(24px,2.8vw,36px) var(--head);color:var(--ac)}
+.recap .meta{margin-top:10px;padding:10px;border-radius:10px;background:rgba(255,246,240,.08);font-size:12.5px;line-height:1.45}
+.nav{position:fixed;bottom:2.2vh;left:50%;transform:translateX(-50%);display:flex;gap:10px;align-items:center;z-index:5;background:rgba(20,9,6,.9);padding:6px 12px;border-radius:99px;color:var(--creme);font:700 12px var(--head)}
+#dots{display:flex;align-items:center;gap:6px}
+.dot{position:relative;width:8px;height:8px;flex:none;border-radius:50%;background:rgba(255,246,240,.35);border:0;padding:0;cursor:pointer;transition:transform .2s,background .2s}
+.dot:hover{background:var(--creme);transform:scale(1.35)}
+.dot.on{background:var(--ac);transform:scale(1.4)}
+.dot.sep{margin-left:10px}
+.dot::after{content:attr(data-t);position:absolute;bottom:22px;left:50%;transform:translateX(-50%);background:var(--noir);color:var(--creme);border:1px solid rgba(255,246,240,.25);font:700 11px var(--head);padding:5px 9px;border-radius:8px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .15s}
+.dot:hover::after,.dot:focus-visible::after{opacity:1}
+.nav #pv,.nav #nx{background:#F85A20;color:#fff;border:0;border-radius:99px;width:30px;height:30px;font-size:15px;cursor:pointer}
+@media(max-width:860px){.g2,.g3,.g4{grid-template-columns:1fr}.packs{grid-template-columns:repeat(2,1fr)}.slide{justify-content:flex-start;padding:5vh 6vw 13vh}.arrow{grid-template-columns:1fr}.arrow .mid{transform:rotate(90deg);height:24px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5"/></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8 6.6 19.7l1.1-6.1L3.2 9.4l6.1-.8z"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+<symbol id="send" viewBox="0 0 24 24"><path d="M3 11l18-7-7 18-2-8z"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+<symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.5 3-6 6.5-6s6.5 2.5 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14c3 0 5 2 5 5"/></symbol>
+<symbol id="chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+<symbol id="heart" viewBox="0 0 24 24"><path d="M12 21s-8-5-9.5-10A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 5C20 16 12 21 12 21z"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+<symbol id="bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+<symbol id="key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3"/></symbol>
+<symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+<symbol id="paper" viewBox="0 0 24 24"><path d="M5 4h11l3 3v13H5z"/><path d="M8 10h8M8 14h8M8 17h5"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="euro" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 9a4 4 0 1 0 0 6M8 11h5M8 13.5h5"/></symbol>
+<symbol id="wrench" viewBox="0 0 24 24"><path d="M14.5 6.5a4 4 0 0 0 4.9 4.9L21 13l-8 8-3-3 8-8z"/><path d="M3 21l5-5"/></symbol>
+<symbol id="calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M16 12h0M8 16h2M12 16h2M16 16h0"/></symbol>
+</defs></svg>
+<div id="deck">
+
+<!-- 1 Couverture -->
+<section class="slide cover">
+<div class="kick">evelyne · Décembre 2026</div>
+<h1>Perpignan Camper<br>Accompagner vos clients,<br>de la première visite à la signature</h1>
+<p class="sub">Notre réponse à votre échange du 26 novembre.</p>
+</section>
+
+<!-- 2 Sommaire -->
+<section class="slide dark">
+<div class="kick">Sommaire</div>
+<h2>Quatre temps</h2>
+<div class="grid g4 mix">
+<div class="card rise"><div class="ico"><svg class="i"><use href="#chat"/></svg></div><h3>.1 Votre métier</h3><p class="small">Vos concessions, vos clients, vos priorités</p></div>
+<div class="card rise"><div class="ico"><svg class="i"><use href="#search"/></svg></div><h3>.2 Notre lecture</h3><p class="small">Ce qui marche, votre marché, vos sites</p></div>
+<div class="card rise"><div class="ico"><svg class="i"><use href="#key"/></svg></div><h3>.3 Six blocs</h3><p class="small">Une stratégie que vous composez</p></div>
+<div class="card rise"><div class="ico"><svg class="i"><use href="#calc"/></svg></div><h3>.4 Planning et votre pack</h3><p class="small">Quand, comment on mesure, et votre calculateur</p></div>
+</div>
+</section>
+
+<!-- 3 Métier -->
+<section class="slide light">
+<div class="kick">.1 Votre métier</div>
+<h2>Vos concessions, vos clients, vos priorités</h2>
+<p class="lead">Lors de notre visio du 26 novembre, vous nous avez décrit votre métier avec précision. Voici ce que nous en retenons.</p>
+<div class="grid g3 mix">
+<div class="card rise"><div class="ico"><svg class="i"><use href="#wrench"/></svg></div><h3>Un métier de service</h3><p class="small">Concessionnaire de camping-cars avec atelier, SAV, financement et rachat. Votre force : la proximité et la taille humaine.</p></div>
+<div class="card rise"><div class="ico"><svg class="i"><use href="#pin"/></svg></div><h3>Trois concessions, trois territoires</h3><p class="small">Perpignan, Saleilles et Narbonne, à environ 45 minutes les unes des autres, sans transfert de stock. Chaque site a sa zone et ses clients.</p></div>
+<div class="card rise"><div class="ico"><svg class="i"><use href="#users"/></svg></div><h3>Des clients à accompagner</h3><p class="small">Surtout des couples de 58 ans et plus, souvent novices depuis le Covid, avec 7 à 10 visites avant d'acheter.</p></div>
+<div class="card rise"><div class="ico"><svg class="i"><use href="#euro"/></svg></div><h3>Un achat qui se joue sur la confiance</h3><p class="small">Le prix n'est que la fin du parcours. Les grosses remises ne marquent plus : découvrir le produit et l'équipe compte autant.</p></div>
+<div class="card rise"><div class="ico"><svg class="i"><use href="#play"/></svg></div><h3>Une audience sur Facebook et YouTube</h3><p class="small">Vos clients ont 55 à 70 ans. Vous croyez aux vidéos plus longues et pédagogiques, et à trois types de contenus : inspiration, produits, vie du magasin.</p></div>
+<div class="card rise"><div class="ico"><svg class="i"><use href="#cal"/></svg></div><h3>Un rythme qui dépend des constructeurs</h3><p class="small">Les offres arrivent sans prévenir. Vos temps forts : le salon de début janvier, les portes ouvertes d'avril et la série du printemps.</p></div>
+</div>
+</section>
+
+<!-- 4 Parcours client -->
+<section class="slide dark">
+<div class="kick">.1 Vos clients</div>
+<h2>Un parcours long : il faut rester présent à chaque étape</h2>
+<p class="lead">Perpignan Camper arrive souvent en premier. Notre rôle est que votre nom soit encore là quand votre client décide.</p>
+<div class="grid g3 mix" style="margin-bottom:16px">
+<div class="card"><div class="big"><span data-count="7">7</span> à <span data-count="10">10</span></div><h3>visites avant d'acheter</h3></div>
+<div class="card"><div class="big"><span data-count="2">2</span> à <span data-count="3">3</span><small> ans</small></div><h3>de réflexion pour certains</h3></div>
+<div class="card hl"><div class="big">1<small> jour</small></div><h3>pour conclure en magasin</h3><p class="small">Au lendemain, la vente est perdue. Le vendeur est central.</p></div>
+</div>
+<div class="flow seq">
+<div class="step"><em>1</em>Rêver<p>Le projet naît</p></div>
+<div class="step"><em>2</em>Découvrir<p>Les types de véhicules</p></div>
+<div class="step"><em>3</em>Comparer<p>Concessions, salons, offres</p></div>
+<div class="step"><em>4</em>Se rassurer<p>Avis, service, SAV</p></div>
+<div class="step"><em>5</em>Venir et signer<p>Le jour J en magasin</p></div>
+</div>
+</section>
+
+<!-- 5 Objectifs -> réponses -->
+<section class="slide cream">
+<div class="kick">.1 Vos objectifs</div>
+<h2>Vos objectifs, nos réponses</h2>
+<p class="lead">Chaque priorité que vous avez exprimée a sa réponse dans la stratégie, avec un suivi que vous pouvez lire facilement.</p>
+<div class="arrow rise"><div class="card"><span class="tag n">Votre objectif</span><p>Toucher les 55 à 70 ans là où ils sont</p></div><div class="mid"><svg class="i"><use href="#arrow"/></svg></div><div class="card hl"><span class="tag">Notre réponse</span><p>Facebook en priorité, Instagram en relais, Google au moment où ils cherchent</p></div></div>
+<div class="arrow rise"><div class="card"><span class="tag n">Votre objectif</span><p>Se démarquer au-delà du prix</p></div><div class="mid"><svg class="i"><use href="#arrow"/></svg></div><div class="card hl"><span class="tag">Notre réponse</span><p>Des Social Stories : des mini-séries pour faire découvrir les véhicules, l'équipe et le service</p></div></div>
+<div class="arrow rise"><div class="card"><span class="tag n">Votre objectif</span><p>Réagir aux offres des constructeurs</p></div><div class="mid"><svg class="i"><use href="#arrow"/></svg></div><div class="card hl"><span class="tag">Notre réponse</span><p>Une diffusion Meta que l'on peut renforcer dès qu'une offre tombe</p></div></div>
+<div class="arrow rise"><div class="card"><span class="tag n">Votre objectif</span><p>Retrouver la maîtrise de vos pages Facebook</p></div><div class="mid"><svg class="i"><use href="#arrow"/></svg></div><div class="card hl"><span class="tag">Notre réponse</span><p>Démarche de récupération auprès de Meta, avec un plan B pour garder le lien avec vos abonnés</p></div></div>
+<div class="arrow rise"><div class="card"><span class="tag n">Votre objectif</span><p>Voir ce que chaque action apporte</p></div><div class="mid"><svg class="i"><use href="#arrow"/></svg></div><div class="card hl"><span class="tag">Notre réponse</span><p>Un point mensuel d'une page : appels, rendez-vous, visites, avis</p></div></div>
+</section>
+
+<!-- 6 Ce qui marche -->
+<section class="slide light">
+<div class="kick">.2 Notre lecture</div>
+<h2>On garde ce qui fonctionne déjà</h2>
+<p class="lead">Tout n'est pas à refaire. Voici les points d'appui de votre dispositif actuel.</p>
+<div class="grid g4 mix" style="margin-bottom:16px">
+<div class="card rise"><div class="ico ok"><svg class="i"><use href="#search"/></svg></div><h3>Google Ads</h3><p class="small">Vous en avez constaté l'effet : du trafic en plus dans les 15 jours après la relance.</p></div>
+<div class="card rise"><div class="big"><span data-count="20000">20 000</span></div><h3>personnes touchées</h3><p class="small">Campagne Rapido Days de novembre</p></div>
+<div class="card rise"><div class="big">≈ <span data-count="3">3</span><small> %</small></div><h3>de taux de clic</h3><p class="small">Un bon niveau : l'annonce intéresse</p></div>
+<div class="card rise"><div class="ico ok"><svg class="i"><use href="#paper"/></svg></div><h3>Presse locale</h3><p class="small">L'Indépendant en Une et lindependant.fr : un levier adapté à votre cible.</p></div>
+</div>
+<h3>Vos atouts, ceux que nous mettrons en avant</h3>
+<div class="pills">
+<span class="pill ok"><span class="ico ok"><svg class="i"><use href="#heart"/></svg></span>Le service et le SAV</span>
+<span class="pill ok"><span class="ico ok"><svg class="i"><use href="#pin"/></svg></span>La proximité</span>
+<span class="pill ok"><span class="ico ok"><svg class="i"><use href="#users"/></svg></span>La taille humaine des concessions</span>
+<span class="pill ok"><span class="ico ok"><svg class="i"><use href="#star"/></svg></span>Narbonne, qui vend très bien</span>
+</div>
+<p class="note">Une même personne voit la publicité plusieurs fois avant d'agir : cela rejoint ce que vous décrivez de votre parcours d'achat.</p>
+</section>
+
+<!-- 7 Marché -->
+<section class="slide dark">
+<div class="kick">.2 Votre marché</div>
+<h2>Un parc à taille humaine face à de gros stocks</h2>
+<p class="lead">Un client novice se dirige naturellement vers le plus gros stock. Faire connaître votre nom et votre service est donc une priorité.</p>
+<div class="grid g3 mix">
+<div class="card rise"><div class="ico"><svg class="i"><use href="#pin"/></svg></div><h3>Des concurrents qui s'installent</h3><p class="small">Libertium a ouvert une concession à Narbonne en janvier 2026, sur 7 000 m², et organise des portes ouvertes à Perpignan.</p></div>
+<div class="card rise"><div class="ico"><svg class="i"><use href="#cal"/></svg></div><h3>Un salon chaque début janvier</h3><p class="small">Le Salon du Camping-Car de Perpignan réunit plus de 200 véhicules : c'est là que votre client compare.</p></div>
+<div class="card rise"><div class="ico"><svg class="i"><use href="#users"/></svg></div><h3>Une clientèle post-Covid</h3><p class="small">Beaucoup de nouveaux clients ne vous connaissaient pas : faire découvrir votre métier a toute sa place.</p></div>
+</div>
+<p class="note">Sources : camping-car.com (ouverture Libertium Narbonne, salon de Perpignan), votre retour lors de la visio du 26 novembre.</p>
+</section>
+
+<!-- 8 Analyse du site -->
+<section class="slide cream">
+<div class="kick">.2 Votre site</div>
+<h2>perpignancampingcars.com : une bonne base, des pistes pour aller plus loin</h2>
+<p class="lead">Notre lecture de la page d'accueil. Votre client y vient pour comparer et se rassurer : le site peut jouer ce rôle.</p>
+<div class="grid g2">
+<div class="card rise"><span class="tag g">Ce qui fonctionne</span>
+<ul><li>Recherche de véhicules multicritères (marque, budget, couchages, type)</li><li>Prix affichés sur les annonces</li><li>Prise de rendez-vous en ligne et numéro visible</li><li>Services mis en avant : atelier, financement, assurance, rachat</li><li>Marques reconnues : Rapido, Benimar, Chausson, Knaus, Weinsberg et d'autres</li></ul></div>
+<div class="card rise"><span class="tag">Pistes pour aller plus loin</span>
+<ul><li>Afficher les avis clients : la preuve sociale compte pour un achat de plusieurs dizaines de milliers d'euros</li><li>Alimenter la rubrique Actualités avec vos vidéos et conseils</li><li>Présenter les trois concessions dès l'accueil</li><li>Petits réglages : lien Services, quelques coquilles, mention de copyright</li></ul></div>
+</div>
+<div class="pills" style="margin-top:14px">
+<span class="pill"><span class="ico s"><svg class="i"><use href="#star"/></svg></span>Avis clients à afficher</span>
+<span class="pill"><span class="ico s"><svg class="i"><use href="#play"/></svg></span>Vos vidéos à intégrer</span>
+<span class="pill"><span class="ico s"><svg class="i"><use href="#pin"/></svg></span>Une page par concession</span>
+</div>
+<p class="note">Analyse limitée à la page d'accueil, sans accès aux statistiques du site. Nous la compléterons avec vos données de fréquentation.</p>
+</section>
+
+<!-- 9 Six blocs -->
+<section class="slide dark">
+<div class="kick">.3 Notre stratégie</div>
+<h2>Six blocs, que vous composez avec nous</h2>
+<p class="lead">Chaque bloc répond à un de vos besoins, se discute et se valide séparément, et s'appuie sur ce que vous avez déjà.</p>
+<div class="grid g3 mix">
+<div class="card rise"><div class="ico"><svg class="i"><use href="#shield"/></svg></div><h3>1. Les fondations</h3><p class="small">Facebook retrouvé, avis clients, suivi des contacts</p></div>
+<div class="card rise"><div class="ico"><svg class="i"><use href="#search"/></svg></div><h3>2. Être trouvé</h3><p class="small">Google Ads par concession</p></div>
+<div class="card rise"><div class="ico"><svg class="i"><use href="#chat"/></svg></div><h3>3. Animer vos pages</h3><p class="small">Facebook et Instagram, pour chacune des trois concessions</p></div>
+<div class="card rise"><div class="ico"><svg class="i"><use href="#play"/></svg></div><h3>4. Faire découvrir</h3><p class="small">Les Social Stories, des mini-séries</p></div>
+<div class="card rise"><div class="ico"><svg class="i"><use href="#send"/></svg></div><h3>5. Rester en tête</h3><p class="small">Diffusion Meta, par zone de concession</p></div>
+<div class="card rise"><div class="ico"><svg class="i"><use href="#paper"/></svg></div><h3>6. La presse locale</h3><p class="small">L'Indépendant, maintenue telle que prévue</p></div>
+</div>
+<p class="note">Un cadre de pilotage commun s'ajoute à ces blocs : gestion de projet et point mensuel.</p>
+</section>
+
+<!-- 10 Bloc 1 -->
+<section class="slide light">
+<div class="kick">Bloc 1 · Les fondations</div>
+<h2>Retrouver vos pages, afficher la confiance</h2>
+<p class="lead">Avant d'aller plus loin, on s'assure que la base est solide : vos pages Facebook, vos avis, et le suivi de ce qui arrive en magasin.</p>
+<div class="grid g3 mix">
+<div class="card rise"><div class="ico"><svg class="i"><use href="#key"/></svg></div><h3>Vos pages Facebook</h3><ul><li>Démarche de récupération auprès de Meta, avec l'appui de Christine</li><li>Si elle n'aboutit pas : nouvelles pages, et information de vos abonnés</li></ul></div>
+<div class="card rise"><div class="ico"><svg class="i"><use href="#star"/></svg></div><h3>Vos avis clients</h3><ul><li>Faciliter la demande d'avis par vos équipes (QR code en magasin, message après livraison)</li><li>Répondre à chaque avis : votre service fait votre différence</li></ul></div>
+<div class="card rise"><div class="ico"><svg class="i"><use href="#phone"/></svg></div><h3>Suivi des contacts</h3><ul><li>Appels, demandes de rendez-vous, formulaires, par concession</li><li>Un point mensuel d'une page</li></ul></div>
+</div>
+</section>
+
+<!-- 11 Bloc 2 -->
+<section class="slide cream">
+<div class="kick">Bloc 2 · Être trouvé</div>
+<h2>Google Ads : être là quand votre client cherche</h2>
+<p class="lead">Vous en avez vu l'effet : on le conserve, on le structure par concession et on l'étend à la découverte.</p>
+<div class="serp rise"><div class="sbar"><svg class="i"><use href="#search"/></svg><span class="typed">camping-car Narbonne</span></div>
+<div class="ad"><span class="adtag">Annonce</span><b>Votre concession de camping-cars à Narbonne</b><p>Camping-cars, atelier et SAV. Prenez rendez-vous.</p></div>
+<span class="small">Exemple d'affichage</span></div>
+<div class="grid g2">
+<div class="card rise"><h3>Ce que nous mettons en place</h3>
+<ul><li>Une campagne par concession (Perpignan, Saleilles, Narbonne), pour que chaque client voie le site le plus proche</li><li>Une présence renforcée sur Narbonne, votre site qui vend très bien</li><li>YouTube pour faire découvrir les véhicules aux novices</li><li>Remarketing : rappeler votre marque aux visiteurs qui reviennent</li></ul></div>
+<div class="card hl rise"><h3>Ce que vous y gagnez</h3>
+<ul><li>Du trafic qualifié dans les semaines qui suivent</li><li>Des appels et des demandes de rendez-vous attribués à chaque site</li><li>Le détail de ce qui est fait, transmis séparément</li></ul></div>
+</div>
+</section>
+
+<!-- 12 Bloc 3 animer -->
+<section class="slide light">
+<div class="kick">Bloc 3 · Animer vos pages</div>
+<h2>Des pages vivantes, pour chacune de vos trois concessions</h2>
+<p class="lead">Avant de venir, votre client vérifie que vous êtes sérieux et actifs. Vos pages sont la vitrine qu'il regarde, surtout sur Facebook.</p>
+<div class="grid g2" style="margin-bottom:16px">
+<div class="card rise"><h3>Ce que nous faisons</h3>
+<ul><li>Animation régulière des trois pages : Perpignan, Saleilles et Narbonne</li><li>Vos trois types de contenus : inspiration et voyage, produits et offres, vie du magasin et de l'équipe</li><li>Un planning éditorial partagé, validé avec vous</li><li>Réponses aux messages et aux commentaires</li></ul></div>
+<div class="card hl rise"><h3>Ce que vous y gagnez</h3>
+<ul><li>Facebook en priorité pour les plus de 50 ans, Instagram en relais pour la notoriété</li><li>Des pages qui reflètent votre service et votre proximité</li><li>Un seul circuit pour remonter l'actualité de vos équipes</li></ul></div>
+</div>
+<h3>Comment ça se passe, concrètement</h3>
+<div class="flow seq big4" style="margin-top:8px">
+<div class="step"><div class="ico"><svg class="i"><use href="#users"/></svg></div>Vos équipes partagent<p>une arrivée de véhicule, un événement, une livraison</p></div>
+<svg class="i arr"><use href="#arrow"/></svg>
+<div class="step"><div class="ico"><svg class="i"><use href="#cal"/></svg></div>Nous créons et planifions<p>dans un planning partagé</p></div>
+<svg class="i arr"><use href="#arrow"/></svg>
+<div class="step"><div class="ico"><svg class="i"><use href="#send"/></svg></div>Nous publions<p>sur la page de la bonne concession, après votre validation</p></div>
+</div>
+</section>
+
+<!-- 12 Bloc 3 -->
+<section class="slide dark">
+<div class="kick">Bloc 4 · Faire découvrir</div>
+<h2>Les Social Stories : des mini-séries pour faire découvrir votre métier</h2>
+<p class="lead">Vous croyez à la vidéo pédagogique, là où est votre client. Chaque Social Story est une mini-série, diffusée directement sur Meta pour toucher plus large.</p>
+<div class="grid g2">
+<div class="card rise"><h3>Une mini-série, épisode après épisode</h3>
+<div class="rings seq">
+<div class="rn"><i>1</i>Quel type de véhicule ?</div>
+<div class="rn"><i>2</i>Avant d'acheter</div>
+<div class="rn"><i>3</i>Visite avec votre vendeur</div>
+<div class="rn"><i>4</i>L'atelier et le SAV</div>
+</div>
+<p class="small">Exemples de thèmes, à construire avec vous.</p></div>
+<div class="card rise"><h3>Vos trois types de contenus</h3>
+<ul><li>Inspiration et voyage</li><li>Produits et offres</li><li>Actualité du magasin et de l'équipe</li></ul>
+<h3 style="margin-top:12px">Où on les diffuse</h3>
+<ul><li>Facebook en priorité, pour les plus de 50 ans</li><li>Instagram en relais pour la notoriété</li><li>Reprise sur YouTube possible, si vous le souhaitez</li></ul></div>
+</div>
+</section>
+
+<!-- 13 Bloc 4 -->
+<section class="slide light">
+<div class="kick">Bloc 5 · Rester en tête</div>
+<h2>Diffusion Meta : accompagner le client entre deux visites</h2>
+<p class="lead">Votre client voit plusieurs fois la même annonce avant d'agir. Nous diffusons vos Social Stories directement sur Meta, auprès des 55 ans et plus autour de chaque concession.</p>
+<div class="grid g3 mix" style="margin-bottom:16px">
+<div class="card rise"><div class="ico"><svg class="i"><use href="#heart"/></svg></div><h3>Notoriété sans offre prix</h3><p class="small">Votre équipe, vos véhicules, votre service : un socle qui fonctionne même sans offre constructeur.</p></div>
+<div class="card rise"><div class="ico"><svg class="i"><use href="#cal"/></svg></div><h3>Le salon de début janvier</h3><p class="small">Une campagne ciblée sur les personnes qui habitent à environ 40 minutes de Perpignan ou de Saleilles.</p></div>
+<div class="card rise"><div class="ico"><svg class="i"><use href="#bolt"/></svg></div><h3>Une diffusion qui s'adapte</h3><p class="small">Quand une offre constructeur tombe ou qu'un temps fort approche, on peut la renforcer rapidement.</p></div>
+</div>
+<h3>Le parcours d'une future cliente</h3>
+<div class="flow seq big4" style="margin-top:8px">
+<div class="step"><div class="ico"><svg class="i"><use href="#play"/></svg></div>Elle voit votre mini-série<p>sur Facebook ou Instagram</p></div>
+<svg class="i arr"><use href="#arrow"/></svg>
+<div class="step"><div class="ico"><svg class="i"><use href="#heart"/></svg></div>Elle la revoit<p>quelques jours plus tard, avec un autre épisode</p></div>
+<svg class="i arr"><use href="#arrow"/></svg>
+<div class="step"><div class="ico"><svg class="i"><use href="#search"/></svg></div>Elle vous cherche<p>sur Google : votre nom lui est familier</p></div>
+<svg class="i arr"><use href="#arrow"/></svg>
+<div class="step"><div class="ico"><svg class="i"><use href="#pin"/></svg></div>Elle vient en concession<p>et rencontre votre équipe</p></div>
+</div>
+</section>
+
+<!-- 14 Zones -->
+<section class="slide cream">
+<div class="kick">Bloc 5 · Les zones</div>
+<h2>Où toucher vos futurs clients, concession par concession</h2>
+<div class="mapwrap">
+<svg class="map rise" viewBox="0 0 540 720" role="img" aria-label="Carte schématique des zones de diffusion autour de Perpignan, Saleilles et Narbonne"><rect width="540" height="720" fill="#F6EFE8"/><circle cx="310" cy="536" r="200" fill="#F85A20" opacity=".13"/><circle cx="360" cy="186" r="200" fill="#C03A14" opacity=".13"/><polygon points="445,720 445,707 424,679 401,647 378,630 378,581 375,525 378,469 378,399 383,364 388,308 414,252 445,210 486,182 506,147 540,128 540,720" fill="#D5E4EA"/><polyline points="445,707 424,679 401,647 378,630 378,581 375,525 378,469 378,399 383,364 388,308 414,252 445,210 486,182 506,147 540,128" fill="none" stroke="#9DB7C2" stroke-width="1.5"/><polygon points="445,707 291,686 180,688 100,700 0,702 0,720 445,720" fill="#E9E2DA"/><polyline points="445,707 291,686 180,688 100,700 0,702" fill="none" stroke="#B9ADA2" stroke-width="1.5" stroke-dasharray="5 4"/><text class="es" x="150" y="712">ESPAGNE</text><text class="sea" x="455" y="440">Mer Méditerranée</text><g class="cty" style="--d:0.15s"><circle class="pulse" cx="319" cy="547" r="9" fill="#F85A20"/><circle cx="319" cy="547" r="9" fill="#F85A20" stroke="#fff" stroke-width="3"/><text class="cc" x="331" y="563" text-anchor="start">Saleilles</text></g><g class="cty" style="--d:0s"><circle class="pulse" cx="304" cy="526" r="9" fill="#F85A20"/><circle cx="304" cy="526" r="9" fill="#F85A20" stroke="#fff" stroke-width="3"/><text class="cc" x="290" y="522" text-anchor="end">Perpignan</text></g><g class="cty" style="--d:0.35s"><circle cx="363" cy="525" r="5" fill="#7A4A36" stroke="#fff" stroke-width="2"/><text x="371" y="529" text-anchor="start">Canet-en-Roussillon</text></g><g class="cty" style="--d:0.47s"><circle cx="291" cy="476" r="5" fill="#7A4A36" stroke="#fff" stroke-width="2"/><text x="299" y="480" text-anchor="start">Rivesaltes</text></g><g class="cty" style="--d:0.59s"><circle cx="235" cy="567" r="5" fill="#7A4A36" stroke="#fff" stroke-width="2"/><text x="227" y="571" text-anchor="end">Thuir</text></g><g class="cty" style="--d:0.71s"><circle cx="342" cy="595" r="5" fill="#7A4A36" stroke="#fff" stroke-width="2"/><text x="334" y="599" text-anchor="end">Elne</text></g><g class="cty" style="--d:0.83s"><circle cx="370" cy="633" r="5" fill="#7A4A36" stroke="#fff" stroke-width="2"/><text x="362" y="637" text-anchor="end">Argelès-sur-Mer</text></g><g class="cty" style="--d:0.95s"><circle cx="400" cy="648" r="5" fill="#7A4A36" stroke="#fff" stroke-width="2"/><text x="408" y="652" text-anchor="start">Collioure</text></g><g class="cty" style="--d:1.07s"><circle cx="271" cy="648" r="5" fill="#7A4A36" stroke="#fff" stroke-width="2"/><text x="263" y="652" text-anchor="end">Le Boulou</text></g><g class="cty" style="--d:1.19s"><circle cx="230" cy="674" r="5" fill="#7A4A36" stroke="#fff" stroke-width="2"/><text x="222" y="678" text-anchor="end">Céret</text></g><g class="cty" style="--d:1.31s"><circle cx="164" cy="546" r="5" fill="#7A4A36" stroke="#fff" stroke-width="2"/><text x="172" y="550" text-anchor="start">Ille-sur-Têt</text></g><g class="cty" style="--d:1.43s"><circle cx="373" cy="378" r="5" fill="#7A4A36" stroke="#fff" stroke-width="2"/><text x="381" y="382" text-anchor="start">Leucate</text></g><g class="cty" style="--d:1.9s"><circle class="pulse" cx="360" cy="186" r="9" fill="#C03A14"/><circle cx="360" cy="186" r="9" fill="#C03A14" stroke="#fff" stroke-width="3"/><text class="cc" x="374" y="181" text-anchor="start">Narbonne</text></g><g class="cty" style="--d:2.05s"><circle cx="404" cy="239" r="5" fill="#7A4A36" stroke="#fff" stroke-width="2"/><text x="412" y="243" text-anchor="start">Gruissan</text></g><g class="cty" style="--d:2.17s"><circle cx="342" cy="294" r="5" fill="#7A4A36" stroke="#fff" stroke-width="2"/><text x="334" y="298" text-anchor="end">Sigean</text></g><g class="cty" style="--d:2.29s"><circle cx="378" cy="303" r="5" fill="#7A4A36" stroke="#fff" stroke-width="2"/><text x="386" y="307" text-anchor="start">Port-la-Nouvelle</text></g><g class="cty" style="--d:2.41s"><circle cx="235" cy="175" r="5" fill="#7A4A36" stroke="#fff" stroke-width="2"/><text x="243" y="179" text-anchor="start">Lézignan-Corbières</text></g><g class="cty" style="--d:2.53s"><circle cx="383" cy="154" r="5" fill="#7A4A36" stroke="#fff" stroke-width="2"/><text x="375" y="158" text-anchor="end">Coursan</text></g><g class="cty" style="--d:2.65s"><circle cx="378" cy="84" r="5" fill="#7A4A36" stroke="#fff" stroke-width="2"/><text x="370" y="88" text-anchor="end">Capestang</text></g><g class="cty" style="--d:2.77s"><circle cx="468" cy="74" r="5" fill="#7A4A36" stroke="#fff" stroke-width="2"/><text x="460" y="78" text-anchor="end">Béziers</text></g><g class="cty" style="--d:3.1s"><circle cx="26" cy="166" r="5" fill="#fff" stroke="#7A4A36" stroke-width="2" stroke-dasharray="3 2"/><text x="26" y="188" text-anchor="start">Carcassonne (à tester)</text></g></svg>
+<div class="legend">
+<div class="card rise"><span class="tag">Perpignan et Saleilles</span>
+<p class="small" style="margin-top:0">Le salon de début janvier se tient à Perpignan : c'est la première zone à activer.</p>
+<div class="cities"><span>Cabestany</span><span>Saint-Estève</span><span>Le Soler</span></div></div>
+<div class="card rise"><span class="tag" style="--ac2:#C03A14">Narbonne</span>
+<p class="small" style="margin-top:0">Votre site qui vend très bien, et l'un des moins servis en communication : une zone à renforcer.</p>
+<div class="cities"><span>Fleury d'Aude</span></div></div>
+<div class="card hl rise"><h3>Qui nous ciblons</h3><p class="small" style="margin-top:0">Les couples de 55 à 70 ans et plus, avec des centres d'intérêt liés au camping-car et au voyage, dans un rayon d'environ 40 minutes autour de chaque concession.</p></div>
+<p class="note" style="margin:0">Carte schématique, villes proposées d'après les temps de trajet et à ajuster avec vous. Les zones se chevauchent autour de Leucate : la publicité s'adresse alors à la concession la plus proche. Les audiences exactes sont estimées dans le gestionnaire de publicités de Meta avant le lancement.</p>
+</div>
+</div>
+</section>
+
+<!-- 15 Bloc 5 -->
+<section class="slide cream">
+<div class="kick">Bloc 6 · La presse locale</div>
+<h2>L'Indépendant : maintenu tel que prévu</h2>
+<p class="lead">C'est un levier adapté à votre cible, que nous conservons dans votre dispositif.</p>
+<div class="grid g2">
+<div class="card rise"><h3>Ce qui est prévu</h3>
+<ul><li>L'Indépendant en Une et lindependant.fr</li><li>La parution restante à caler sur un temps fort</li><li>Un suivi assuré avec Mathilde, comme aujourd'hui</li></ul></div>
+<div class="card hl rise"><h3>Pour que tout se passe bien</h3>
+<ul><li>Vos visuels et informations quelques semaines avant la parution</li><li>Un interlocuteur désigné chez vous pour valider rapidement</li></ul></div>
+</div>
+<p class="note">Maintenu selon le plan média en cours. Ce bloc n'entre pas dans le calculateur de la dernière page.</p>
+</section>
+
+<!-- 16 Pilotage -->
+<section class="slide light">
+<div class="kick">Pilotage</div>
+<h2>Une équipe qui coordonne, un point régulier avec vous</h2>
+<p class="lead">Tous les blocs reposent sur un cadre simple, pour que vous sachiez toujours qui fait quoi et où on en est. Ce pilotage est inclus dans le bloc Google Ads, détaillé dans le calculateur à la dernière page.</p>
+<div class="grid g2">
+<div class="card rise"><div class="ico"><svg class="i"><use href="#cal"/></svg></div><h3>Gestion de projet</h3><ul><li>Planning global et coordination des intervenants</li><li>Validation de vos contenus avant diffusion</li><li>Un interlocuteur unique chez evelyne</li></ul></div>
+<div class="card rise"><div class="ico"><svg class="i"><use href="#chart"/></svg></div><h3>Accompagnement mensuel</h3><ul><li>Un point d'une page : appels, rendez-vous, visites, avis</li><li>Ajustement des campagnes selon vos offres et vos temps forts</li><li>Réponses à vos questions entre deux points</li></ul></div>
+</div>
+</section>
+
+<!-- 17 Vue d'ensemble -->
+<section class="slide cream">
+<div class="kick">.3 Vue d'ensemble</div>
+<h2>Chaque bloc accompagne une étape de votre client</h2>
+<p class="lead">Ensemble, ils couvrent tout le parcours : de la découverte à la signature.</p>
+<div class="flow" style="margin-bottom:14px">
+<div class="step"><em>Rêver</em><p>Social Stories<br>Diffusion Meta</p></div>
+<div class="step"><em>Découvrir</em><p>Social Stories<br>Google Ads</p></div>
+<div class="step"><em>Comparer</em><p>Diffusion Meta<br>Presse locale</p></div>
+<div class="step"><em>Se rassurer</em><p>Avis clients<br>Vos pages et votre site</p></div>
+<div class="step"><em>Venir</em><p>Google Ads par site<br>Meta autour de chaque concession</p></div>
+</div>
+<div class="pills">
+<span class="pill"><span class="ico s"><svg class="i"><use href="#shield"/></svg></span>Bloc 1 : tout le parcours</span>
+<span class="pill"><span class="ico s"><svg class="i"><use href="#search"/></svg></span>Bloc 2 : être trouvé</span>
+<span class="pill"><span class="ico s"><svg class="i"><use href="#chat"/></svg></span>Bloc 3 : se rassurer</span>
+<span class="pill"><span class="ico s"><svg class="i"><use href="#play"/></svg></span>Bloc 4 : découvrir</span>
+<span class="pill"><span class="ico s"><svg class="i"><use href="#send"/></svg></span>Bloc 5 : rester en tête</span>
+<span class="pill"><span class="ico s"><svg class="i"><use href="#paper"/></svg></span>Bloc 6 : comparer</span>
+</div>
+</section>
+
+<!-- 18 Planning -->
+<section class="slide light">
+<div class="kick">.4 Planning</div>
+<h2>Trois temps sur l'année</h2>
+<p class="lead">Les fondations d'abord, le contenu ensuite, puis un rythme régulier qui prépare le salon de janvier suivant. Vous pouvez aussi choisir une durée différente dans le calculateur.</p>
+<div class="grid g3 mix">
+<div class="card rise"><span class="tag">Décembre à janvier</span><h3>Poser les bases</h3><ul><li>Pages Facebook récupérées, ou nouvelles pages</li><li>Avis et suivi des contacts</li><li>Animation de vos trois pages</li><li>Google Ads par concession</li><li>Diffusion Meta autour du salon de janvier</li></ul></div>
+<div class="card rise"><span class="tag">Février à juin</span><h3>Faire découvrir</h3><ul><li>Animation régulière de vos pages</li><li>Création et diffusion des Social Stories</li><li>Diffusion Meta par zone</li><li>Presse locale sur un temps fort</li><li>Portes ouvertes d'avril et série constructeurs du printemps</li></ul></div>
+<div class="card rise"><span class="tag">Juillet à décembre</span><h3>Entretenir et préparer</h3><ul><li>Poursuite des campagnes et de l'animation sur chaque concession</li><li>Bilan et ajustements</li><li>Préparation du salon de janvier suivant</li></ul></div>
+</div>
+</section>
+
+<!-- 19 Mesure -->
+<section class="slide dark">
+<div class="kick">.4 Mesure</div>
+<h2>Vous saurez ce que chaque action produit</h2>
+<p class="lead">Un point mensuel d'une page, avec des indicateurs que vous reconnaissez : ceux de votre magasin.</p>
+<div class="grid g4 mix">
+<div class="card rise"><div class="ico"><svg class="i"><use href="#phone"/></svg></div><h3>Appels et rendez-vous</h3><p class="small">Par concession, pour voir ce qui fait venir vos clients.</p></div>
+<div class="card rise"><div class="ico"><svg class="i"><use href="#pin"/></svg></div><h3>Visites et formulaires</h3><p class="small">Demandes reçues et suites données.</p></div>
+<div class="card rise"><div class="ico"><svg class="i"><use href="#star"/></svg></div><h3>Avis clients</h3><p class="small">Nombre d'avis, réponse à chaque avis, note Google.</p></div>
+<div class="card rise"><div class="ico"><svg class="i"><use href="#chart"/></svg></div><h3>Portée et clics</h3><p class="small">Personnes touchées, nombre de fois où elles voient vos annonces, taux de clic.</p></div>
+</div>
+<p class="note">Nous fixerons ensemble les objectifs chiffrés avec vos résultats de départ.</p>
+</section>
+
+<!-- 20 Prochaines étapes -->
+<section class="slide light">
+<div class="kick">Et maintenant</div>
+<h2>Les prochaines étapes</h2>
+<div class="grid g4 mix" style="margin-bottom:16px">
+<div class="card rise"><div class="big">1</div><h3>Pages Facebook</h3><p class="small">Nous contactons Christine et lançons la démarche auprès de Meta.</p></div>
+<div class="card rise"><div class="big">2</div><h3>Détail Google Ads</h3><p class="small">Nous vous envoyons le détail des campagnes et leurs résultats.</p></div>
+<div class="card rise"><div class="big">3</div><h3>Votre pack</h3><p class="small">Vous composez votre dispositif dans le calculateur de l'écran suivant.</p></div>
+<div class="card rise"><div class="big">4</div><h3>Le calendrier</h3><p class="small">Nous fixons les dates : salon de janvier, Social Stories, parutions.</p></div>
+</div>
+<div class="card hl">
+<h3>Votre équipe evelyne</h3>
+<p>Jérémy Lopes · Mathilde Boyer · Emma Leroy, Pôle Digital</p>
+</div>
+</section>
+
+<!-- 21 Calculateur -->
+<section class="slide cream" id="calc">
+<div class="kick">.4 Votre pack</div>
+<h2>Composez votre dispositif, bloc par bloc</h2>
+<p class="lead">Partez d'un pack ou construisez le vôtre : tout faire, seulement Google Ads, ou ce qui vous convient. Le total se met à jour à chaque choix.</p>
+<div class="packs" id="packs">
+<button class="pack" data-pack="google" type="button"><b>Google Ads seul</b><span>Être trouvé quand le client cherche</span><em data-pt="google"></em></button>
+<button class="pack" data-pack="decouverte" type="button"><b>Découverte</b><span>Fondations, Social Stories et diffusion Meta</span><em data-pt="decouverte"></em></button>
+<button class="pack" data-pack="complet" type="button"><b>Complet</b><span>Tous les blocs, de la découverte à la signature</span><em data-pt="complet"></em></button>
+<button class="pack" data-pack="custom" type="button"><b>Sur mesure</b><span>Vous réglez chaque bloc vous-même</span><em data-pt="custom"></em></button>
+</div>
+<div class="grid g2">
+<div class="mods">
+<div class="mod"><div class="small" style="margin:0 0 4px">Durée du dispositif</div><div class="rg" style="margin-top:0"><input type="range" id="r-m" min="3" max="12" step="1"><output id="o-m"></output></div></div>
+<div class="mod" id="mod-fond"><label class="sw"><input type="checkbox" id="c-fond"><span><b>1. Fondations</b><i>2 000 € HT, forfait</i></span></label></div>
+<div class="mod" id="mod-gads"><label class="sw"><input type="checkbox" id="c-gads"><span><b>2. Google Ads</b><i>3 campagnes, une par concession</i></span></label><div class="rg"><input type="range" id="r-gb" min="500" max="1500" step="50"><output id="o-gb"></output></div><p class="small" style="margin-top:2px">Minimum de 500 € par campagne et par mois. Inclut la gestion de projet (2 000 € HT) et l'accompagnement mensuel (200 € HT par mois).</p></div>
+<div class="mod" id="mod-cm"><label class="sw"><input type="checkbox" id="c-cm"><span><b>3. Animation des pages</b><i>12 860 € HT sur 12 mois</i></span></label><p class="small" style="margin-top:2px">Les trois pages : Perpignan, Saleilles et Narbonne.</p></div>
+<div class="mod" id="mod-story"><label class="sw"><input type="checkbox" id="c-story"><span><b>4. Social Stories</b><i>1 850 € HT l'unité</i></span></label><div class="rg"><input type="range" id="r-sq" min="1" max="8" step="1"><output id="o-sq"></output></div></div>
+<div class="mod" id="mod-meta"><label class="sw"><input type="checkbox" id="c-meta"><span><b>5. Diffusion Meta</b><i>1 000 € HT par mois</i></span></label><p class="small" style="margin-top:2px">Zones de Perpignan et Saleilles, et de Narbonne.</p></div>
+<p class="note" style="margin-top:2px">Bloc 6, presse locale : maintenu selon le plan média en cours, hors calculateur.</p>
+</div>
+<div class="card recap" id="recap"></div>
+</div>
+</section>
+
+</div>
+<div class="nav"><button id="pv" aria-label="Précédent">‹</button><div id="dots"></div><button id="nx" aria-label="Suivant">›</button><span id="ct">1 / 22</span></div>
+<script>
+(function(){
+document.documentElement.classList.add('js');
+var d=document.getElementById('deck'),s=d.querySelectorAll('.slide'),c=document.getElementById('ct');
+function idx(){return Math.round(d.scrollLeft/d.clientWidth)}
+function go(i){i=Math.max(0,Math.min(s.length-1,i));d.scrollTo({left:i*d.clientWidth,behavior:'smooth'})}
+document.getElementById('pv').onclick=function(){go(idx()-1)};
+document.getElementById('nx').onclick=function(){go(idx()+1)};
+document.addEventListener('keydown',function(e){
+ var t=e.target&&e.target.tagName;if(t==='INPUT'||t==='BUTTON'&&e.key!=='ArrowRight'&&e.key!=='ArrowLeft'&&false)return;
+ if(t==='INPUT')return;
+ if(e.key==='ArrowRight')go(idx()+1);if(e.key==='ArrowLeft')go(idx()-1)});
+function fmt(n){return Math.round(n).toLocaleString('fr-FR')}
+function count(el){var t=parseFloat(el.getAttribute('data-count')),st=null;if(!isFinite(t))return;
+ function f(ts){if(!st)st=ts;var p=Math.min(1,(ts-st)/1400),e=1-Math.pow(1-p,3);el.textContent=fmt(t*e);if(p<1)requestAnimationFrame(f);else el.textContent=fmt(t)}
+ requestAnimationFrame(f)}
+function enter(sl){if(sl.classList.contains('in'))return;sl.classList.add('in');sl.querySelectorAll('[data-count]').forEach(count)}
+var NAMES=['Couverture','Sommaire','Votre métier','Vos clients','Vos objectifs','Ce qui marche','Votre marché','Votre site','Six blocs','Bloc 1 Fondations','Bloc 2 Google Ads','Bloc 3 Animer vos pages','Bloc 4 Social Stories','Bloc 5 Diffusion Meta','Bloc 5 Zones','Bloc 6 Presse locale','Pilotage','Vue d\'ensemble','Planning','Mesure','Prochaines étapes','Votre pack'];
+var SEP={2:1,5:1,8:1,18:1,21:1};
+var dw=document.getElementById('dots'),dots=[];
+for(var q=0;q<s.length;q++){(function(q){var b=document.createElement('button');b.className='dot'+(SEP[q]?' sep':'');b.setAttribute('data-t',(q+1)+'. '+(NAMES[q]||''));b.setAttribute('aria-label',NAMES[q]||'Écran '+(q+1));b.onclick=function(){go(q)};dw.appendChild(b);dots.push(b)})(q)}
+function upd(){var i=idx();c.textContent=(i+1)+' / '+s.length;for(var k=0;k<dots.length;k++)dots[k].classList.toggle('on',k===i);enter(s[i])}
+d.addEventListener('scroll',function(){clearTimeout(window._t);window._t=setTimeout(upd,120)});
+window.addEventListener('resize',upd);
+upd();
+
+/* Calculateur */
+var CM=12860,FOND=2000,PM=2000,ACC=200,STORY=1850,META=1000,CPM=2.77,CPC=0.22,NS=3;
+var S={m:12,fond:true,gads:true,gb:550,cm:true,story:true,sq:4,meta:true,pack:'complet'};
+var PRE={
+ google:{fond:false,gads:true,gb:550,cm:false,story:false,sq:4,meta:false},
+ decouverte:{fond:true,gads:false,gb:550,cm:false,story:true,sq:4,meta:true},
+ complet:{fond:true,gads:true,gb:550,cm:true,story:true,sq:4,meta:true}
+};
+function $(id){return document.getElementById(id)}
+function eur(n){return fmt(n)+' €'}
+function compute(x){
+ var L=[],t=0,any=x.fond||x.gads||x.cm||x.story||x.meta;
+ if(x.fond){L.push(['Fondations','forfait',FOND]);t+=FOND}
+ if(x.gads){var g=NS*x.gb*x.m+PM+ACC*x.m;L.push(['Google Ads, gestion de projet et accompagnement',NS+' campagnes × '+fmt(x.gb)+' € × '+x.m+' mois, gestion de projet '+fmt(PM)+' €, accompagnement '+fmt(ACC)+' € × '+x.m+' mois',g]);t+=g}
+ if(x.cm){var c=Math.round(CM*x.m/12);L.push(['Animation des pages',fmt(CM)+' € sur 12 mois'+(x.m<12?' (au prorata)':''),c]);t+=c}
+ if(x.story){var q=x.sq*STORY;L.push(['Social Stories',x.sq+' × '+fmt(STORY)+' €',q]);t+=q}
+ if(x.meta){var m=META*x.m;L.push(['Diffusion Meta',fmt(META)+' € × '+x.m+' mois',m]);t+=m}
+ return {lines:L,total:t,any:any};
+}
+function withM(p){var o={m:S.m};for(var k in p)o[k]=p[k];return o}
+function render(){
+ $('c-fond').checked=S.fond;$('c-gads').checked=S.gads;$('c-story').checked=S.story;$('c-cm').checked=S.cm;$('c-meta').checked=S.meta;
+ $('r-m').value=S.m;$('r-gb').value=S.gb;$('r-sq').value=S.sq;
+ $('o-m').textContent=S.m+' mois';$('o-gb').textContent=fmt(S.gb)+' € / campagne / mois';$('o-sq').textContent=S.sq+(S.sq>1?' Stories':' Story');
+ $('mod-fond').classList.toggle('off',!S.fond);$('mod-gads').classList.toggle('off',!S.gads);$('mod-story').classList.toggle('off',!S.story);$('mod-cm').classList.toggle('off',!S.cm);$('mod-meta').classList.toggle('off',!S.meta);
+ var ps=document.querySelectorAll('.pack');
+ for(var i=0;i<ps.length;i++){var k=ps[i].getAttribute('data-pack');ps[i].classList.toggle('on',k===S.pack);
+  var em=ps[i].querySelector('em');
+  if(k==='custom'){em.textContent=eur(compute(S).total)+' HT'}else{em.textContent=eur(compute(withM(PRE[k])).total)+' HT'}}
+ var r=compute(S),h='<h3>Votre pack</h3>';
+ if(!r.any){h+='<p class="small">Cochez au moins un bloc pour voir le détail.</p>'}
+ else{
+  for(var j=0;j<r.lines.length;j++){h+='<div class="rl"><span>'+r.lines[j][0]+'<small>'+r.lines[j][1]+'</small></span><span>'+eur(r.lines[j][2])+'</span></div>'}
+  h+='<div class="tot"><span>Total HT sur '+S.m+' mois</span><b>'+eur(r.total)+'</b></div>';
+  h+='<p class="small" style="color:var(--creme)">Soit environ '+eur(r.total/S.m)+' HT par mois en moyenne.</p>';
+  if(S.meta){
+   var mt=META*S.m;
+   h+='<div class="meta"><b>Diffusion Meta, estimation</b><br>≈ '+fmt(mt/CPM*1000)+' affichages de votre annonce (nombre de fois où elle est vue) et ≈ '+fmt(mt/CPC)+' clics sur la période, répartis entre les zones de Perpignan et Saleilles, et de Narbonne.</div>';
+  }
+ }
+ h+='<p class="note" style="color:var(--creme)">Montants HT, sur la base de vos choix. Presse locale hors calculateur.</p>';
+ $('recap').innerHTML=h;
+}
+function applyPack(k){
+ if(k==='custom'){S.pack='custom';render();return}
+ var p=PRE[k];for(var a in p){S[a]=p[a]}S.pack=k;render();
+}
+document.getElementById('packs').addEventListener('click',function(e){var b=e.target.closest('.pack');if(b)applyPack(b.getAttribute('data-pack'))});
+function bindC(id,key){$(id).addEventListener('change',function(){S[key]=this.checked;S.pack='custom';render()})}
+function bindR(id,key){$(id).addEventListener('input',function(){S[key]=parseInt(this.value,10);if(key!=='m')S.pack='custom';render()})}
+bindC('c-fond','fond');bindC('c-gads','gads');bindC('c-story','story');bindC('c-cm','cm');bindC('c-meta','meta');
+bindR('r-m','m');bindR('r-gb','gb');bindR('r-sq','sq');
+render();
+})();
+</script>
+</body>
+</html>
